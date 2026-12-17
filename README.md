@@ -2,7 +2,7 @@
 🚀 **iOS Developer | Swift | UIKit | API Integration | Mobile App Development**  
 
 ## 👀 About Me  
-- 🎯 Experienced **iOS Developer** with 2 years of hands-on expertise in **mobile app development**.  
+- 🎯 Experienced **iOS Developer** with 3.6 years of hands-on expertise in **mobile app development**.  
 - 💻 Proficient in **Swift, UIKit, CoreData, and Auto Layout** for building scalable iOS applications.  
 - 🔗 Strong understanding of **RESTful APIs, JSON parsing, and third-party library integrations**.  
 - 🛠 Passionate about **UI/UX design, debugging, and writing clean, high-performance code**.  
